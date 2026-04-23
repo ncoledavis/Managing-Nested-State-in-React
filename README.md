@@ -110,4 +110,4 @@ base: './'
 
 ## Summary
 This project was made to create a showcase on how to user react based pages to update nested values state immutably. Which was used so that way values were updated as needed 
-YouTube Link:
+YouTube Link: https://youtu.be/NFqJVDLPS7o
